@@ -23,6 +23,14 @@ public:
             cout<<"X";
         }
     }
+    void VeKhung(){
+        for (int i= MINX ; i <= MAXX ; i++)
+            for (int j= MINX ; j <= MAXY ; j++)
+                if ((i == MINX) ||(i == MAXX) ||(j=MINY) || (j == MAXY)){
+                gotoxy(i,j);
+                printf("+");
+                }
+    }
     void DiChuyen(int Huong){
         for (int i = DoDai-1; i>0;i--)
             A[i] = A[i-1];
@@ -50,6 +58,7 @@ int main()
         }
         system("cls");
         r.Ve();
+        VeKhung();
         r.DiChuyen(Huong);
         Sleep(300);
     }
